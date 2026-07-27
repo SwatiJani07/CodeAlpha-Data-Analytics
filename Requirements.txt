@@ -1,0 +1,15 @@
+## Requirements
+
+The following Python libraries are required to run this project:
+
+- requests – Sends HTTP requests to the Books to Scrape website and downloads the webpage content.
+
+- beautifulsoup4 – Parses HTML pages and extracts book information such as title, price, availability, and rating.
+
+- pandas– Loads, processes, analyzes, and stores tabular data in CSV format.
+
+- matplotlib – Creates charts and visualizations such as bar charts, histograms, pie charts, and box plots.
+
+- notebook – Provides the Jupyter Notebook environment used to develop and run the project.
+
+- ipykernel – Enables the Python kernel required to execute code in Jupyter Notebook.
